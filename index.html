@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hina Gul - Lecturer & Researcher in Accounting & Finance</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            500: '#10b981', // Emerald for Green Finance
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065f46',
+                            900: '#064e3b',
+                        },
+                        accent: {
+                            light: '#f8fafc',
+                            dark: '#0f172a',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons for Beautiful Visuals -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Custom styling for print support */
+        @media print {
+            .no-print { display: none !important; }
+            body { background-color: white; color: black; }
+            .print-card { border: 1px solid #e2e8f0; box-shadow: none !important; break-inside: avoid; }
+        }
+        /* Custom smooth scroll bar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="font-sans bg-slate-50 text-slate-800 antialiased selection:bg-brand-200 selection:text-brand-900">
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100 no-print">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center space-x-3">
+                    <div class="h-9 w-9 bg-brand-700 text-white rounded-lg flex items-center justify-center font-bold text-lg shadow-md shadow-brand-500/20">
+                        HG
+                    </div>
+                    <div>
+                        <span class="font-bold text-slate-900 tracking-tight block">Hina Gul</span>
+                        <span class="text-xs text-brand-700 font-semibold uppercase tracking-wider block">Accounting & Finance</span>
+                    </div>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-slate-600 hover:text-brand-700 font-medium transition-colors">About</a>
+                    <a href="#experience" class="text-slate-600 hover:text-brand-700 font-medium transition-colors">Experience</a>
+                    <a href="#education" class="text-slate-600 hover:text-brand-700 font-medium transition-colors">Education</a>
+                    <a href="#research" class="text-slate-600 hover:text-brand-700 font-medium transition-colors">Research Hub</a>
+                    <a href="#supervision" class="text-slate-600 hover:text-brand-700 font-medium transition-colors">Supervision</a>
+                    <a href="#courses" class="text-slate-600 hover:text-brand-700 font-medium transition-colors">Teaching</a>
+                    <a href="ffy2.pdf" download class="inline-flex items-center justify-center px-4 py-2 border border-transparent text-sm font-semibold rounded-lg text-white bg-brand-700 hover:bg-brand-800 shadow-md shadow-brand-700/10 hover:shadow-lg transition-all duration-150">
+                        <i class="fa-solid fa-download mr-2"></i> Full CV (ffy2.pdf)
+                    </a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-500 hover:text-slate-700 focus:outline-none p-2 rounded-md">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 px-4 pt-2 pb-4 space-y-2">
+            <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-700 transition-colors">About</a>
+            <a href="#experience" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-700 transition-colors">Experience</a>
+            <a href="#education" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-700 transition-colors">Education</a>
+            <a href="#research" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-700 transition-colors">Research Hub</a>
+            <a href="#supervision" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-700 transition-colors">Supervision</a>
+            <a href="#courses" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-700 transition-colors">Teaching</a>
+            <a href="ffy2.pdf" download class="block w-full text-center px-4 py-2 mt-4 text-sm font-semibold rounded-lg text-white bg-brand-700 hover:bg-brand-800 shadow-md transition-all">
+                <i class="fa-solid fa-download mr-2"></i> Download CV (ffy2.pdf)
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero / Profile Header Section -->
+    <header class="relative bg-gradient-to-br from-slate-900 via-emerald-950 to-slate-900 text-white overflow-hidden py-16 sm:py-24">
+        <!-- Abstract Background Shapes for Graphic Appeal -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <svg class="absolute top-0 right-0 w-1/2 h-full text-brand-500 transform translate-x-24 -translate-y-12" fill="currentColor" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <polygon points="50,0 100,0 100,100 0,100" />
+            </svg>
+            <div class="absolute bottom-10 left-10 w-96 h-96 rounded-full bg-brand-500 filter blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center lg:items-start justify-between gap-12">
+                <!-- Profile Image with Custom Fallback Handling -->
+                <div class="flex-shrink-0 flex flex-col items-center">
+                    <div class="relative group">
+                        <div class="absolute -inset-1 rounded-full bg-gradient-to-r from-brand-400 to-emerald-600 opacity-75 blur transition duration-1000 group-hover:opacity-100"></div>
+                        <div class="relative w-48 h-48 sm:w-56 sm:h-56 rounded-full overflow-hidden border-4 border-slate-900 bg-slate-800 shadow-2xl">
+                            <!-- Attempt to load "hina pic.jpg.jpeg", fallback to standard UI placeholder if it fails -->
+                            <img src="hina pic.jpg.jpeg" 
+                                 alt="Hina Gul" 
+                                 class="w-full h-full object-cover object-top"
+                                 onerror="this.onerror=null; this.src='https://placehold.co/400x400/064e3b/ffffff?text=Hina+Gul';">
+                        </div>
+                    </div>
+                    <!-- Badges -->
+                    <div class="mt-4 flex flex-wrap gap-2 justify-center">
+                        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-brand-500/20 text-brand-300 border border-brand-500/30">
+                            <i class="fa-solid fa-graduation-cap mr-1.5"></i> MPhil (UOL)
+                        </span>
+                        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-brand-500/20 text-brand-300 border border-brand-500/30">
+                            <i class="fa-solid fa-leaf mr-1.5"></i> Green Finance Specialist
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Text / Title Block -->
+                <div class="flex-1 text-center lg:text-left">
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight font-serif text-white">
+                        Hina Gul
+                    </h1>
+                    <p class="mt-3 text-lg sm:text-xl text-emerald-400 font-medium">
+                        Lecturer in Accounting & Finance
+                    </p>
+                    <p class="text-slate-300 mt-1 font-medium text-sm sm:text-base flex flex-wrap justify-center lg:justify-start gap-x-4 gap-y-2">
+                        <span><i class="fa-solid fa-university mr-1.5 text-brand-500"></i>University of Lahore, City Campus</span>
+                        <span class="hidden sm:inline text-slate-500">|</span>
+                        <span><i class="fa-solid fa-map-marker-alt mr-1.5 text-brand-500"></i>Lahore, Pakistan</span>
+                    </p>
+
+                    <!-- Quick Contact Row -->
+                    <div class="mt-6 flex flex-wrap justify-center lg:justify-start gap-4">
+                        <a href="mailto:hina.gul9891@gmail.com" class="inline-flex items-center px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white transition-all text-sm font-medium border border-slate-700/50">
+                            <i class="fa-regular fa-envelope mr-2.5 text-brand-400"></i> hina.gul9891@gmail.com
+                        </a>
+                        <a href="ffy2.pdf" download class="inline-flex items-center px-4 py-2 rounded-lg bg-brand-600 hover:bg-brand-500 text-white transition-all text-sm font-bold shadow-lg shadow-brand-600/20">
+                            <i class="fa-solid fa-file-pdf mr-2.5"></i> Download Comprehensive Resume (ffy2.pdf)
+                        </a>
+                    </div>
+
+                    <!-- Statistics grid representing outstanding record -->
+                    <div class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-4 pt-8 border-t border-slate-800">
+                        <div class="text-center lg:text-left">
+                            <p class="text-2xl sm:text-3xl font-extrabold text-white">3.96</p>
+                            <p class="text-xs uppercase tracking-wider text-slate-400 font-bold mt-1">MPhil CGPA</p>
+                        </div>
+                        <div class="text-center lg:text-left">
+                            <p class="text-2xl sm:text-3xl font-extrabold text-white">3+</p>
+                            <p class="text-xs uppercase tracking-wider text-slate-400 font-bold mt-1">Publications</p>
+                        </div>
+                        <div class="text-center lg:text-left">
+                            <p class="text-2xl sm:text-3xl font-extrabold text-white">2</p>
+                            <p class="text-xs uppercase tracking-wider text-slate-400 font-bold mt-1">Theses Supervised</p>
+                        </div>
+                        <div class="text-center lg:text-left">
+                            <p class="text-2xl sm:text-3xl font-extrabold text-white">6+ Yrs</p>
+                            <p class="text-xs uppercase tracking-wider text-slate-400 font-bold mt-1">Industry & Acad. Exp</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Content Main Area -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <!-- Left Sticky Sidebar (Personal Details, Core Strengths, Languages) -->
+            <div class="lg:col-span-1 space-y-8">
+                <!-- Personal Info Card -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 print-card">
+                    <h3 class="text-lg font-bold text-slate-900 border-b border-slate-100 pb-3 flex items-center">
+                        <i class="fa-solid fa-user-circle mr-2 text-brand-600"></i> Personal Details
+                    </h3>
+                    <dl class="mt-4 space-y-4 text-sm text-slate-600">
+                        <div>
+                            <dt class="font-semibold text-slate-900">Academic Discipline</dt>
+                            <dd class="mt-0.5">Accounting and Finance</dd>
+                        </div>
+                        <div>
+                            <dt class="font-semibold text-slate-900">Current Affiliation</dt>
+                            <dd class="mt-0.5">School of Accounting and Finance, University of Lahore</dd>
+                        </div>
+                        <div>
+                            <dt class="font-semibold text-slate-900">Work Address</dt>
+                            <dd class="mt-0.5 leading-relaxed">Lecturer, School of Accounting and Finance, University of Lahore, City Campus, Lahore, Pakistan</dd>
+                        </div>
+                        <div>
+                            <dt class="font-semibold text-slate-900">Home Address</dt>
+                            <dd class="mt-0.5">2-H/1 Model Town, Lahore</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <!-- Technical Skills Core (STATA, etc) -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 print-card">
+                    <h3 class="text-lg font-bold text-slate-900 border-b border-slate-100 pb-3 flex items-center">
+                        <i class="fa-solid fa-gears mr-2 text-brand-600"></i> Technical Expertise
+                    </h3>
+                    <div class="mt-4 space-y-3">
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+                                <span>STATA (Statistics & Data)</span>
+                                <span>Experienced</span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-1.5">
+                                <div class="bg-brand-600 h-1.5 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+                                <span>Academic Research Methodologies</span>
+                                <span>Advanced</span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-1.5">
+                                <div class="bg-brand-600 h-1.5 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+                                <span>Database Literature Searching</span>
+                                <span>Advanced</span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-1.5">
+                                <div class="bg-brand-600 h-1.5 rounded-full" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+                                <span>MS Excel, Word, PowerPoint</span>
+                                <span>Expert</span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-1.5">
+                                <div class="bg-brand-600 h-1.5 rounded-full" style="width: 95%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Languages & Attributes -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 print-card">
+                    <h3 class="text-lg font-bold text-slate-900 border-b border-slate-100 pb-3 flex items-center">
+                        <i class="fa-solid fa-language mr-2 text-brand-600"></i> Languages
+                    </h3>
+                    <div class="mt-4 space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm font-medium text-slate-700">English</span>
+                            <span class="text-xs px-2.5 py-1 bg-brand-50 text-brand-700 rounded-full font-semibold">Fluent (Professional)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm font-medium text-slate-700">Urdu</span>
+                            <span class="text-xs px-2.5 py-1 bg-slate-100 text-slate-700 rounded-full font-semibold">Native Proficiency</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Personal Attributes & Qualities -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 print-card">
+                    <h3 class="text-lg font-bold text-slate-900 border-b border-slate-100 pb-3 flex items-center">
+                        <i class="fa-solid fa-sparkles mr-2 text-brand-600"></i> Key Characteristics
+                    </h3>
+                    <ul class="mt-4 space-y-2 text-sm text-slate-600">
+                        <li class="flex items-start">
+                            <span class="text-brand-500 mr-2"><i class="fa-solid fa-check"></i></span>
+                            <span>Analytical & Problem-solving acumen</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-brand-500 mr-2"><i class="fa-solid fa-check"></i></span>
+                            <span>Strong leadership & collegiate teamwork</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-brand-500 mr-2"><i class="fa-solid fa-check"></i></span>
+                            <span>Excellent interpersonal communication</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-brand-500 mr-2"><i class="fa-solid fa-check"></i></span>
+                            <span>Self-motivated, goal-oriented & diligent</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-brand-500 mr-2"><i class="fa-solid fa-check"></i></span>
+                            <span>Performs effectively under project constraints</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Hobbies & Interests -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 print-card">
+                    <h3 class="text-lg font-bold text-slate-900 border-b border-slate-100 pb-3 flex items-center">
+                        <i class="fa-solid fa-heart mr-2 text-brand-600"></i> Hobbies & Interests
+                    </h3>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span class="inline-flex items-center px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">
+                            <i class="fa-solid fa-book-open mr-1.5 text-slate-500"></i> Reading
+                        </span>
+                        <span class="inline-flex items-center px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">
+                            <i class="fa-solid fa-pen-fancy mr-1.5 text-slate-500"></i> Poetry
+                        </span>
+                        <span class="inline-flex items-center px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">
+                            <i class="fa-solid fa-clone mr-1.5 text-slate-500"></i> Playing Cards
+                        </span>
+                        <span class="inline-flex items-center px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">
+                            <i class="fa-solid fa-utensils mr-1.5 text-slate-500"></i> Cooking
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Middle & Right Content Columns Combined (Main Feed) -->
+            <div class="lg:col-span-2 space-y-8">
+                
+                <!-- About Me section -->
+                <section id="about" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-100 print-card">
+                    <h2 class="text-2xl font-bold text-slate-900 tracking-tight font-serif flex items-center">
+                        <span class="w-1.5 h-6 bg-brand-600 rounded-full mr-3"></span> About Me
+                    </h2>
+                    <div class="mt-4 text-slate-600 leading-relaxed space-y-4">
+                        <p>
+                            I am a passionate academic, researcher, and educator specializing in <strong>Accounting and Finance</strong>. I completed my MPhil in Accounting and Finance from the University of Lahore in 2026 with an exceptional CGPA of <strong>3.96</strong>, following my MSc in Accounting and Finance with a CGPA of <strong>3.64</strong> from the same institution. My academic journey has strengthened my technical expertise in accounting standards, corporate finance, rigorous data analysis, and advanced research designs.
+                        </p>
+                        <p>
+                            Currently, I operate as a <strong>Lecturer at the School of Accounting and Finance, University of Lahore (City Campus)</strong>, where I teach undergraduate students, supervise professional academic activities, and actively publish. Previously, I served as <strong>Manager Administration</strong> at the College of Accountancy & Professional Studies, mastering academic management and organizational leadership.
+                        </p>
+                        <p>
+                            My principal research interests are focused on pioneering domains including <strong>financial development, green finance, renewable energy integration, environmental sustainability, corporate governance, and sustainable economic progress</strong>. I publish inside top peer-reviewed journals to contribute solutions to today's critical environmental and systemic financial challenges.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Professional Experience Timeline -->
+                <section id="experience" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-100 print-card">
+                    <h2 class="text-2xl font-bold text-slate-900 tracking-tight font-serif flex items-center mb-8">
+                        <span class="w-1.5 h-6 bg-brand-600 rounded-full mr-3"></span> Professional Experience
+                    </h2>
+                    
+                    <div class="relative border-l-2 border-slate-100 pl-6 ml-4 space-y-10">
+                        <!-- Current Job -->
+                        <div class="relative">
+                            <!-- Bullet Point -->
+                            <span class="absolute -left-[31px] top-1.5 bg-brand-600 border-4 border-brand-50 w-6 h-6 rounded-full flex items-center justify-center text-[10px] text-white">
+                                <i class="fa-solid fa-briefcase"></i>
+                            </span>
+                            <div>
+                                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-brand-50 text-brand-700">
+                                    August 01, 2025 – Present
+                                </span>
+                                <h3 class="text-lg font-bold text-slate-900 mt-2">Lecturer (Accounting & Finance)</h3>
+                                <p class="text-sm font-semibold text-slate-600">The University of Lahore (City Campus), Lahore</p>
+                                <ul class="mt-3 text-sm text-slate-600 list-disc list-inside space-y-1.5">
+                                    <li>Instruct and mentor undergraduate programs on critical courses including Corporate Finance, Investment Planning, and Research Methodology.</li>
+                                    <li>Supervise and evaluate undergraduate dissertations to foster academic vigor.</li>
+                                    <li>Perform collaborative research projects centered on Green Finance, Renewables, and South Asian macroeconomic transitions.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Previous Job -->
+                        <div class="relative">
+                            <!-- Bullet Point -->
+                            <span class="absolute -left-[31px] top-1.5 bg-slate-400 border-4 border-slate-50 w-6 h-6 rounded-full flex items-center justify-center text-[10px] text-white">
+                                <i class="fa-solid fa-briefcase"></i>
+                            </span>
+                            <div>
+                                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-700">
+                                    June 01, 2019 – February 28, 2025
+                                </span>
+                                <h3 class="text-lg font-bold text-slate-900 mt-2">Manager Administration</h3>
+                                <p class="text-sm font-semibold text-slate-600">College of Accountancy & Professional Studies (CAPS)</p>
+                                <ul class="mt-3 text-sm text-slate-600 list-disc list-inside space-y-1.5">
+                                    <li>Directed day-to-day administrative frameworks, personnel assignments, and admissions support operations.</li>
+                                    <li>Coordinated with faculty members and professional governing boards to organize curriculum Delivery.</li>
+                                    <li>Optimized cost-effective resource allocations while ensuring premium education support standards.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Educational History Grid -->
+                <section id="education" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-100 print-card">
+                    <h2 class="text-2xl font-bold text-slate-900 tracking-tight font-serif flex items-center mb-6">
+                        <span class="w-1.5 h-6 bg-brand-600 rounded-full mr-3"></span> Educational History
+                    </h2>
+                    
+                    <div class="space-y-6">
+                        <!-- MPhil -->
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between p-4 rounded-xl bg-slate-50 border border-slate-100 hover:border-brand-200 transition-colors">
+                            <div class="flex items-start space-x-3">
+                                <div class="p-2.5 bg-brand-100 rounded-lg text-brand-700 mt-0.5">
+                                    <i class="fa-solid fa-graduation-cap"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900">MPhil in Accounting and Finance</h4>
+                                    <p class="text-sm text-slate-600">University of Lahore</p>
+                                    <p class="text-xs text-brand-700 font-semibold mt-1">Grade: 3.96 CGPA</p>
+                                </div>
+                            </div>
+                            <div class="mt-2 sm:mt-0 text-right">
+                                <span class="text-xs font-bold bg-white px-3 py-1 rounded-md text-slate-500 border border-slate-200">2026</span>
+                            </div>
+                        </div>
+
+                        <!-- MSc -->
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between p-4 rounded-xl bg-slate-50 border border-slate-100 hover:border-brand-200 transition-colors">
+                            <div class="flex items-start space-x-3">
+                                <div class="p-2.5 bg-brand-100 rounded-lg text-brand-700 mt-0.5">
+                                    <i class="fa-solid fa-graduation-cap"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900">MSc in Accounting and Finance</h4>
+                                    <p class="text-sm text-slate-600">University of Lahore</p>
+                                    <p class="text-xs text-brand-700 font-semibold mt-1">Grade: 3.64 CGPA</p>
+                                </div>
+                            </div>
+                            <div class="mt-2 sm:mt-0 text-right">
+                                <span class="text-xs font-bold bg-white px-3 py-1 rounded-md text-slate-500 border border-slate-200">2024</span>
+                            </div>
+                        </div>
+
+                        <!-- Bachelor -->
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between p-4 rounded-xl bg-slate-50 border border-slate-100 hover:border-brand-200 transition-colors">
+                            <div class="flex items-start space-x-3">
+                                <div class="p-2.5 bg-slate-200 rounded-lg text-slate-700 mt-0.5">
+                                    <i class="fa-solid fa-building-columns"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900">Bachelor of Commerce (B.Com)</h4>
+                                    <p class="text-sm text-slate-600">University of Karachi</p>
+                                    <p class="text-xs text-slate-500 font-semibold mt-1">Major: Finance | Second Division</p>
+                                </div>
+                            </div>
+                            <div class="mt-2 sm:mt-0 text-right">
+                                <span class="text-xs font-bold bg-white px-3 py-1 rounded-md text-slate-500 border border-slate-200">2002</span>
+                            </div>
+                        </div>
+
+                        <!-- Inter -->
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between p-4 rounded-xl bg-slate-50 border border-slate-100 hover:border-brand-200 transition-colors">
+                            <div class="flex items-start space-x-3">
+                                <div class="p-2.5 bg-slate-200 rounded-lg text-slate-700 mt-0.5">
+                                    <i class="fa-solid fa-scroll"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900">Intermediate (I.Com)</h4>
+                                    <p class="text-sm text-slate-600">Science and Commerce College, Karachi</p>
+                                    <p class="text-xs text-slate-500 font-semibold mt-1">Grade B</p>
+                                </div>
+                            </div>
+                            <div class="mt-2 sm:mt-0 text-right">
+                                <span class="text-xs font-bold bg-white px-3 py-1 rounded-md text-slate-500 border border-slate-200">2000</span>
+                            </div>
+                        </div>
+
+                        <!-- Matric -->
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between p-4 rounded-xl bg-slate-50 border border-slate-100 hover:border-brand-200 transition-colors">
+                            <div class="flex items-start space-x-3">
+                                <div class="p-2.5 bg-slate-200 rounded-lg text-slate-700 mt-0.5">
+                                    <i class="fa-solid fa-certificate"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900">Matriculation (Arts)</h4>
+                                    <p class="text-sm text-slate-600">Pak Land Government Secondary School, Karachi</p>
+                                    <p class="text-xs text-slate-500 font-semibold mt-1">Grade B</p>
+                                </div>
+                            </div>
+                            <div class="mt-2 sm:mt-0 text-right">
+                                <span class="text-xs font-bold bg-white px-3 py-1 rounded-md text-slate-500 border border-slate-200">1998</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Research Hub & Publications -->
+                <section id="research" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-100 print-card">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-6">
+                        <h2 class="text-2xl font-bold text-slate-900 tracking-tight font-serif flex items-center">
+                            <span class="w-1.5 h-6 bg-brand-600 rounded-full mr-3"></span> Research Hub
+                        </h2>
+                        
+                        <!-- Search Publications Input (Client-Side Filter) -->
+                        <div class="mt-4 md:mt-0 relative max-w-xs w-full">
+                            <span class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none text-slate-400">
+                                <i class="fa-solid fa-magnifying-glass text-sm"></i>
+                            </span>
+                            <input type="text" id="research-search" placeholder="Search publication..." class="w-full text-sm pl-9 pr-4 py-2 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition-all">
+                        </div>
+                    </div>
+
+                    <!-- Category Tab Bar -->
+                    <div class="flex space-x-2 border-b border-slate-100 pb-3 mb-6 overflow-x-auto no-print">
+                        <button onclick="filterPublications('all')" id="tab-all" class="pub-tab px-4 py-1.5 rounded-lg text-sm font-semibold bg-brand-700 text-white transition-all">
+                            All Works
+                        </button>
+                        <button onclick="filterPublications('green')" id="tab-green" class="pub-tab px-4 py-1.5 rounded-lg text-sm font-semibold text-slate-600 hover:bg-slate-50 transition-all">
+                            Green Finance / Environment
+                        </button>
+                        <button onclick="filterPublications('regional')" id="tab-regional" class="pub-tab px-4 py-1.5 rounded-lg text-sm font-semibold text-slate-600 hover:bg-slate-50 transition-all">
+                            Regional Development
+                        </button>
+                    </div>
+
+                    <!-- Publications list -->
+                    <div class="space-y-6" id="publications-container">
+                        <!-- Publication 3 (Latest 2026) -->
+                        <div class="pub-item p-5 rounded-xl border border-slate-100 hover:border-brand-100 bg-slate-50/50 transition-all hover:shadow-sm" data-category="green">
+                            <div class="flex justify-between items-start">
+                                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-brand-100 text-brand-800 uppercase tracking-wide">Green Finance</span>
+                                <span class="text-xs font-semibold text-slate-400">2026</span>
+                            </div>
+                            <h3 class="text-base font-bold text-slate-900 mt-2 hover:text-brand-700 transition-colors">
+                                The Synergistic Impact of Green Finance and Environmental Regulations on Energy Resilience: Evidence from OECD Nations
+                            </h3>
+                            <p class="text-xs text-slate-500 mt-1.5 font-semibold">
+                                <i class="fa-regular fa-user mr-1"></i> <strong class="text-slate-700">Hina Gul</strong>, Wajid Alim, Muhammad Humayun Malik.
+                            </p>
+                            <p class="text-xs text-slate-400 mt-1 font-medium">
+                                <i class="fa-solid fa-journal-whills mr-1"></i> International Journal of Social Sciences Bulletin, Volume 4, Issue 5, 2026.
+                            </p>
+                        </div>
+
+                        <!-- Publication 2 -->
+                        <div class="pub-item p-5 rounded-xl border border-slate-100 hover:border-brand-100 bg-slate-50/50 transition-all hover:shadow-sm" data-category="green">
+                            <div class="flex justify-between items-start">
+                                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800 uppercase tracking-wide">Renewable Energy</span>
+                                <span class="text-xs font-semibold text-slate-400">In Press</span>
+                            </div>
+                            <h3 class="text-base font-bold text-slate-900 mt-2 hover:text-brand-700 transition-colors">
+                                Green Finance, Renewable Energy, and Economic Growth: A Structural Equation Modelling Approach in Europe and Central Asia
+                            </h3>
+                            <p class="text-xs text-slate-500 mt-1.5 font-semibold">
+                                <i class="fa-regular fa-user mr-1"></i> Muhammad Salman Khan, <strong class="text-slate-700">Hina Gull</strong>.
+                            </p>
+                            <p class="text-xs text-slate-400 mt-1 font-medium">
+                                <i class="fa-solid fa-gear mr-1"></i> Status: Research Contribution, Peer-Reviewed Framework.
+                            </p>
+                        </div>
+
+                        <!-- Publication 1 -->
+                        <div class="pub-item p-5 rounded-xl border border-slate-100 hover:border-brand-100 bg-slate-50/50 transition-all hover:shadow-sm" data-category="regional">
+                            <div class="flex justify-between items-start">
+                                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-slate-100 text-slate-700 uppercase tracking-wide">Financial Development</span>
+                                <span class="text-xs font-semibold text-slate-400">2025</span>
+                            </div>
+                            <h3 class="text-base font-bold text-slate-900 mt-2 hover:text-brand-700 transition-colors">
+                                Financial Development and Population Growth as Drivers of Environmental Change: Evidence from South Asia
+                            </h3>
+                            <p class="text-xs text-slate-500 mt-1.5 font-semibold">
+                                <i class="fa-regular fa-user mr-1"></i> Syed Ammar Husain, Wajid Alim, <strong class="text-slate-700">Hina Gull</strong>, Muhammad Azeem.
+                            </p>
+                            <p class="text-xs text-slate-400 mt-1 font-medium">
+                                <i class="fa-solid fa-journal-whills mr-1"></i> Indus Journal of Social Sciences, 3 (1), 526-536, 2025.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Download Option for the Main Reference PDF -->
+                    <div class="mt-8 p-4 bg-brand-50 border border-brand-100 rounded-xl flex flex-col sm:flex-row items-center justify-between">
+                        <div class="flex items-center space-x-3 text-center sm:text-left mb-4 sm:mb-0">
+                            <div class="p-3 bg-brand-600 text-white rounded-lg">
+                                <i class="fa-solid fa-file-pdf text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-950 text-sm">Need details on publication abstracts and dataset indices?</h4>
+                                <p class="text-xs text-slate-600">The referenced <strong class="text-brand-900">ffy2.pdf</strong> file includes full indices.</p>
+                            </div>
+                        </div>
+                        <a href="ffy2.pdf" download class="inline-flex items-center px-4 py-2 bg-brand-700 hover:bg-brand-800 text-white text-xs font-bold rounded-lg shadow transition-all whitespace-nowrap">
+                            <i class="fa-solid fa-download mr-1.5"></i> Download PDF
+                        </a>
+                    </div>
+                </section>
+
+                <!-- Research Supervision -->
+                <section id="supervision" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-100 print-card">
+                    <h2 class="text-2xl font-bold text-slate-900 tracking-tight font-serif flex items-center mb-6">
+                        <span class="w-1.5 h-6 bg-brand-600 rounded-full mr-3"></span> Research Supervision
+                    </h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Thesis Supervision 1 -->
+                        <div class="p-5 rounded-xl border border-slate-100 bg-slate-50/30 flex flex-col justify-between">
+                            <div>
+                                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-indigo-50 text-indigo-700 mb-3">
+                                    BS Thesis Supervisor (2026)
+                                </span>
+                                <h3 class="text-sm font-bold text-slate-900 leading-snug">
+                                    Determinants of CO2 Emissions: Asserting the Effects of Green Finance and Renewable Energy
+                                </h3>
+                                <div class="mt-4 space-y-1 text-xs text-slate-500">
+                                    <p><strong class="text-slate-700">Student:</strong> Iqra Rashid</p>
+                                    <p><strong class="text-slate-700">Program:</strong> BS Accounting and Finance</p>
+                                    <p><strong class="text-slate-700">Institution:</strong> Lahore School of Accounting & Finance, UOL</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Thesis Supervision 2 -->
+                        <div class="p-5 rounded-xl border border-slate-100 bg-slate-50/30 flex flex-col justify-between">
+                            <div>
+                                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-amber-50 text-amber-700 mb-3">
+                                    BS Thesis Supervisor (2026)
+                                </span>
+                                <h3 class="text-sm font-bold text-slate-900 leading-snug">
+                                    Determinants of Digital Finance: Evidence from Digital Inclusion, Income Level, and Internet Penetration in MENA
+                                </h3>
+                                <div class="mt-4 space-y-1 text-xs text-slate-500">
+                                    <p><strong class="text-slate-700">Student:</strong> Shahreen Shahid</p>
+                                    <p><strong class="text-slate-700">Program:</strong> BS Accounting and Finance</p>
+                                    <p><strong class="text-slate-700">Institution:</strong> Lahore School of Accounting & Finance, UOL</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Undergraduate Courses Taught -->
+                <section id="courses" class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-100 print-card">
+                    <h2 class="text-2xl font-bold text-slate-900 tracking-tight font-serif flex items-center mb-6">
+                        <span class="w-1.5 h-6 bg-brand-600 rounded-full mr-3"></span> Undergraduate Curriculum Taught
+                    </h2>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="flex items-center space-x-3 p-4 bg-slate-50 rounded-xl border border-slate-100">
+                            <span class="w-8 h-8 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center font-bold text-sm">01</span>
+                            <span class="font-medium text-slate-800 text-sm">Financial and Investment Planning</span>
+                        </div>
+                        <div class="flex items-center space-x-3 p-4 bg-slate-50 rounded-xl border border-slate-100">
+                            <span class="w-8 h-8 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center font-bold text-sm">02</span>
+                            <span class="font-medium text-slate-800 text-sm">Corporate Finance</span>
+                        </div>
+                        <div class="flex items-center space-x-3 p-4 bg-slate-50 rounded-xl border border-slate-100">
+                            <span class="w-8 h-8 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center font-bold text-sm">03</span>
+                            <span class="font-medium text-slate-800 text-sm">Fundamentals of Financial Decisions</span>
+                        </div>
+                        <div class="flex items-center space-x-3 p-4 bg-slate-50 rounded-xl border border-slate-100">
+                            <span class="w-8 h-8 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center font-bold text-sm">04</span>
+                            <span class="font-medium text-slate-800 text-sm">Research Methodology</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Industrial Visits & Trainings -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Train & Colloquiums -->
+                    <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 print-card">
+                        <h3 class="text-lg font-bold text-slate-900 border-b border-slate-100 pb-3 flex items-center">
+                            <i class="fa-solid fa-graduation-cap text-brand-600 mr-2"></i> Short Trainings & Colloquiums
+                        </h3>
+                        <div class="mt-4 space-y-4">
+                            <div class="flex items-start">
+                                <span class="p-1 text-emerald-600 bg-emerald-50 rounded-md mt-0.5 mr-3"><i class="fa-solid fa-check text-xs"></i></span>
+                                <div>
+                                    <p class="text-sm font-semibold text-slate-800">LSAF Colloquium 2025</p>
+                                    <p class="text-xs text-slate-500">"A Way forward to Sustainability" (28-Dec-2025)</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="p-1 text-emerald-600 bg-emerald-50 rounded-md mt-0.5 mr-3"><i class="fa-solid fa-check text-xs"></i></span>
+                                <div>
+                                    <p class="text-sm font-semibold text-slate-800">LSAF Colloquium 2024</p>
+                                    <p class="text-xs text-slate-500">"A Way forward to Sustainability" (28-Dec-2024)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Industrial Visits -->
+                    <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 print-card">
+                        <h3 class="text-lg font-bold text-slate-900 border-b border-slate-100 pb-3 flex items-center">
+                            <i class="fa-solid fa-industry text-brand-600 mr-2"></i> Industrial Deployments
+                        </h3>
+                        <div class="mt-4 space-y-4">
+                            <div class="flex items-start">
+                                <span class="p-1.5 text-slate-500 bg-slate-100 rounded-md mt-0.5 mr-3"><i class="fa-solid fa-chart-line text-xs"></i></span>
+                                <div>
+                                    <p class="text-sm font-semibold text-slate-800">Pakistan Stock Exchange (PSX)</p>
+                                    <p class="text-xs text-slate-500">Gained practical exposure to equity index tracking, investments, and clearing mechanisms.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="p-1.5 text-slate-500 bg-slate-100 rounded-md mt-0.5 mr-3"><i class="fa-solid fa-industry text-xs"></i></span>
+                                <div>
+                                    <p class="text-sm font-semibold text-slate-800">Coppergate Industries</p>
+                                    <p class="text-xs text-slate-500">Observed real-world cost systems, product cycle margins, and industrial quality controls.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-slate-900 text-slate-400 mt-20 border-t border-slate-800 py-12 no-print">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center space-x-3">
+                    <div class="h-8 w-8 bg-brand-700 text-white rounded-lg flex items-center justify-center font-bold text-sm">
+                        HG
+                    </div>
+                    <span class="font-bold text-white text-lg tracking-tight">Hina Gul Portfolio</span>
+                </div>
+                <p class="text-xs text-slate-500 text-center md:text-right">
+                    &copy; 2026 Hina Gul. All academic & professional rights reserved. Reference File: <span class="font-semibold text-slate-400">ffy2.pdf</span>. Photo Reference: <span class="font-semibold text-slate-400">hina pic.jpg.jpeg</span>.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Simple JS logic for Client-Side Filtering & Responsiveness -->
+    <script>
+        // Interactive Mobile Menu
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Hide mobile menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Interactive Publication Search (Filtering titles and authors)
+        const searchInput = document.getElementById('research-search');
+        searchInput.addEventListener('input', (e) => {
+            const query = e.target.value.toLowerCase();
+            const items = document.querySelectorAll('.pub-item');
+            
+            items.forEach(item => {
+                const titleText = item.querySelector('h3').innerText.toLowerCase();
+                const authorText = item.querySelector('p').innerText.toLowerCase();
+                
+                if (titleText.includes(query) || authorText.includes(query)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+
+        // Interactive Category Filter Tab Actions
+        function filterPublications(category) {
+            const tabs = document.querySelectorAll('.pub-tab');
+            const items = document.querySelectorAll('.pub-item');
+
+            // Reset tabs styling
+            tabs.forEach(tab => {
+                tab.classList.remove('bg-brand-700', 'text-white');
+                tab.classList.add('text-slate-600', 'hover:bg-slate-50');
+            });
+
+            // Set clicked tab to active state
+            const clickedTab = document.getElementById(`tab-${category}`);
+            clickedTab.classList.remove('text-slate-600', 'hover:bg-slate-50');
+            clickedTab.classList.add('bg-brand-700', 'text-white');
+
+            // Filter items
+            items.forEach(item => {
+                if (category === 'all' || item.getAttribute('data-category') === category) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
